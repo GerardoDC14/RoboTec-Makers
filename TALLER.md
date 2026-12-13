@@ -3,9 +3,20 @@
 ## Prepara las laptops
 
 - **Antes de la clase** identifica las Tortugas con una etiqueta y comprueba en **Motores** que esté seleccionada la ficha del robot de cada mesa. Los ajustes del robot físico se comparten entre los equipos de esa cuenta de Windows.
-- **Al recibir a un grupo** pulsa la estrella junto a **Nuevo programa**. Para continuar una sesión, elige **Cambiar**. Para recibir al siguiente grupo con 0 XP y el tablero vacío, elige **Nuevo equipo**. Pide dos apodos de fantasía. Cualquier persona que use esa sesión de Windows puede cambiar de equipo.
+- **Al recibir a un grupo** pulsa la estrella junto a **Nuevo programa**. Para continuar una sesión, elige **Cambiar**. Para recibir al siguiente grupo con 0 XP y el tablero vacío, elige **Nuevo equipo**. En la bienvenida, pidan un nombre inventado para el equipo y otro para la Tortuga. Pueden omitir ambos con **Ahora no**. Cualquier persona que use esa sesión de Windows puede cambiar de equipo.
 - **Al terminar** guarda los programas con el disquete. Los archivos **.robotec** sirven para llevar los bloques y el laberinto a otra laptop. Las insignias y las fichas de motores se guardan por separado en la computadora.
 - **Para limpiar la laptop** abre la estrella y elige **Preparar otra sesión**. Puedes reiniciar el equipo activo o borrar todos los equipos y sus avances. Para restablecer también los ajustes físicos, marca la casilla de motores y selección del Nano. Revisa el alcance antes de confirmar. Los archivos que guardaste con el disquete se conservan.
+
+- **Para elegir la vista** abre **Simulador → Gráficos y rendimiento** junto a las cámaras. Si el movimiento se entrecorta, elige **3D ligero**. Si la laptop tiene dificultades con el 3D, elige **Plano 2D**. La preferencia se conserva en la laptop.
+- **Para preparar la pista** cuenta columnas y filas por separado. En **Piso** puedes usar de 4 a 60 cuadros por lado. Comprueba las unidades con el grupo. Una baldosa de 25 cm mide 250 mm. Con 20 columnas y 10 filas ocupa 5 × 2.5 m en total. Comprueba que las laptops que van a compartir esa pista tengan la versión 1.8.0 o posterior.
+
+## Revisen juntos las conexiones
+
+Pueden [imprimir una hoja por mesa](Diagrama-Tortuga.pdf) o abrir **Diagrama → Paso a paso**. Incluso con los robots armados, pidan al equipo que siga las señales de D2 y D3 y localice los cables de cada rueda. Las 16 marcas sirven para llevar la cuenta del repaso. La aplicación muestra la configuración guardada y no detecta automáticamente el cableado.
+
+Con la batería y el USB desconectados, identifiquen las etiquetas en la placa real. El mapa agrupa pines por función. En el [Nano clásico](https://docs.arduino.cc/resources/pinouts/A000005-full-pinout.pdf), verifiquen D5 y D6 para controlar la potencia. Comprueben VCC, TRIG, ECHO y GND en el [HC-SR04](https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf).
+
+El asesor verifica el voltaje del kit y el regulador del controlador antes de conectar la alimentación. La marca 12V del diagrama identifica el borne de potencia. En el [módulo L298N de referencia](https://docs.sunfounder.com/projects/sf-components/en/latest/component_l298n_module.html), la función del borne de 5 V depende del puente del regulador. Comprueben la variante de cada placa, mantengan una tierra común y eviten unir dos salidas de 5 V.
 
 ## Taller exprés · 75 minutos
 
@@ -19,10 +30,12 @@ Abre **Simulador → Retos → Taller exprés**. Invita a cada equipo a distribu
 | 5–15 | En **Contrarreloj**, prueben avanzar, esperar y detenerse. | ¿Qué hacen las ruedas mientras esperan? |
 | 15–30 | En **Frena a 10 cm**, comparen la lectura del sensor con la distancia que eligieron. | ¿Cuándo conviene frenar? |
 | 30–45 | En **Mi laberinto**, midan las cajas y recreen los pasillos. Usen **Medir** y **Seleccionar** para copiar grupos. | ¿Cabe la Tortuga al girar? |
-| 45–65 | Intenten llegar a la bandera. Tras un choque usen **Revisar choque** y localicen el bloque activo. | ¿Qué cambiarían para el siguiente intento? |
+| 45–65 | Intenten llegar a la bandera. Tras un choque, usen **Revisar choque**. Vuelvan a los bloques y prueben **Pregúntame → Ensaya conmigo**. | ¿Qué cambiarían para el siguiente intento? |
 | 65–75 | Guarden el proyecto, comprueben los bloques y carguen el programa con ayuda del asesor. | ¿Dónde cambió el recorrido al pasar al piso? |
 
 Para cargar, apaguen la alimentación de los motores y levanten las ruedas. Seleccionen el puerto del Nano y esperen el mensaje de éxito. Desconecten el USB, coloquen el robot en la entrada con el camino libre y enciendan los motores con ayuda del asesor.
+
+**Una pregunta para los cuatro integrantes.** En **Ensaya conmigo**, una persona lee los bloques, otra predice si cambiar el valor propuesto aumentará o reducirá la distancia, la tercera compara los centímetros y la cuarta explica qué haría en la pista. Cambien de rol en la siguiente ronda. El ensayo se limita a los primeros 20 segundos de **Mi laberinto** y conserva el programa. **Ver bloque** señala qué pieza pueden ajustar.
 
 Si quedan 15 minutos, prueben **Contrarreloj → Mi laberinto**. Guarden una marca, modifiquen un solo valor y observen cuándo se separan las dos Tortugas. Recuerden que los bloques con **≈** estiman el movimiento por tiempo. Reserven los bloques opcionales para los equipos que quieran explorar más.
 
@@ -69,7 +82,7 @@ Si el tiempo se reduce, conserva una prueba en pantalla y dos distancias física
 
 Para presentar los bloques, abre **Simulador → Retos → ¿Qué pasará?**. Cada ejemplo tiene su propio programa y su pista. Pide al grupo que lea los bloques y elija un resultado antes de pulsar **Comprobar predicción**. Revisen la explicación de RoboTeus y comenten qué cambiarían. Al acertar una vez reciben **Buen ojo**.
 
-Para probar su propio programa, elijan **Retos → Frena a 10 cm**. Activen **Cámara lenta** y pulsen **Pausar** cuando se ilumine una decisión. Pide que lean la distancia en centímetros y señalen qué bloque se ejecutará después. Para probar otra distancia, elijan **Retos → Caja sorpresa → Mover la caja**. Si los sonidos distraen, pueden silenciarlos con el altavoz de la barra superior.
+Para probar su propio programa, elijan **Retos → Frena a 10 cm**. Activen **Cámara lenta** y pulsen **Pausar** cuando se ilumine una decisión. Pide que lean la distancia en centímetros y señalen qué bloque se ejecutará después. Para probar otra distancia, elijan **Retos → Caja sorpresa → Mover la caja**. Para conservar los efectos, elijan **Pregúntame → Silenciar solo la voz**. El altavoz de la barra superior silencia todos los sonidos.
 
 Si queda tiempo, propón **Estaciona**. Pide que ajusten la espera en centésimas de segundo y comparen dos intentos. En **Mi laberinto**, abre **Piso** para indicar el lado de una baldosa. Con **Caja**, pide al grupo que reproduzca dos cajas distintas y que las una al ver **Bordes unidos**. Propón que construyan un pasillo con **Ctrl + arrastrar**. Pueden girar la copia con **Espacio** y apagar o activar el imán con **M**. Pidan a otra persona de la mesa que elija el rumbo de salida usando el dibujo de la Tortuga. El sensor azul señala el frente.
 

@@ -2,14 +2,14 @@
 
 Programa el robot Tortuga con bloques, prueba tus ideas en un simulador 3D y llévalas al Arduino Nano por USB. La aplicación y las actividades están en español.
 
-**[Descargar RoboTec Makers 1.7.0 para Windows x64](https://github.com/GerardoDC14/RoboTec-Makers/releases/download/v1.7.0/RoboTec-Makers-1.7.0-Setup.exe)** · [Última versión disponible](https://github.com/GerardoDC14/RoboTec-Makers/releases/latest) · [Guía para asesores](TALLER.md)
+**[Descargar RoboTec Makers 1.8.0 para Windows x64](https://github.com/GerardoDC14/RoboTec-Makers/releases/download/v1.8.0/RoboTec-Makers-1.8.0-Setup.exe)** · [Última versión disponible](https://github.com/GerardoDC14/RoboTec-Makers/releases/latest) · [Guía para asesores](TALLER.md)
 
 ![El editor de RoboTec Makers con RoboTeus, el laberinto y la conexión al Nano](imagenes/editor.png)
 
 ## Instala en tu laptop
 
 1. Usa Windows 10 u 11 de 64 bits. Si ya usas RoboTec Makers, guarda tu programa en un archivo `.robotec` y cierra la aplicación.
-2. Descarga y ejecuta **RoboTec-Makers-1.7.0-Setup.exe**. En la página de descargas elige el archivo `.exe` en **Assets**. Los archivos `latest.yml` y `.blockmap` son para la aplicación. El ZIP y el TAR contienen la documentación.
+2. Descarga y ejecuta **RoboTec-Makers-1.8.0-Setup.exe**. En la página de descargas elige el archivo `.exe` en **Assets**. Los archivos `latest.yml` y `.blockmap` son para la aplicación. El ZIP y el TAR contienen la documentación.
 3. Si ves «¿Preparar esta computadora para conectar el Arduino Nano?», elige **Sí** con ayuda de tu asesor. Windows puede pedir permisos de administrador para preparar la conexión USB. El instalador de la aplicación carece de firma de editor. Comprueba el origen y el SHA-256 que aparece en la publicación.
 4. Busca la cara de RoboTeus sobre fondo azul en el menú Inicio y abre **RoboTec Makers**. Puedes programar, simular y comprobar tus bloques sin conectar el robot. Una vez descargado el instalador, puedes trabajar sin internet.
 
@@ -17,25 +17,34 @@ El instalador incluye las herramientas de Arduino para el Nano clásico ATmega32
 
 ## Actualiza la aplicación
 
-Si usas una versión anterior a la 1.5.2, instala la 1.7.0 una vez sobre tu versión actual. Guarda tu programa y cierra la aplicación antes de ejecutar el instalador.
+Si usas una versión anterior a la 1.5.2, instala la 1.8.0 una vez sobre tu versión actual. Guarda tu programa y cierra la aplicación antes de ejecutar el instalador.
 
 Desde la 1.5.2, RoboTec Makers busca versiones nuevas en GitHub al abrirse y cada seis horas mientras la aplicación sigue abierta. Con internet, descarga las actualizaciones en segundo plano y verifica su firma. Pulsa el número de versión junto a **RoboTec Makers** para buscar actualizaciones o ver el progreso. Cuando esté lista, guarda tu trabajo y pulsa **Actualizar y reiniciar**. Puedes dejarlo para después de clase.
 
 ## Arma y conecta tu Tortuga
 
 - Abre **Guía del taller → Instructivo** para consultar las siete páginas de armado. Elige una sección en la lista o avanza con las flechas. Pulsa **Al ancho** para ampliar las piezas. La aplicación recuerda la última página.
-- Pulsa **Diagrama** para seguir las conexiones de la Tortuga. También puedes abrirlo desde **Conexión** y volver a tu selección de puerto al cerrarlo. Ambos materiales funcionan sin internet.
-- Con la pila desconectada, revisa con tu asesor qué rueda corresponde a OUT1 y OUT2. En **Motores** elige **Izquierda** si seguiste el diagrama o **Derecha** si usas el montaje original. Guarda los ajustes y vuelve a cargar los bloques.
+- Pulsen **Diagrama → Paso a paso**. Elijan **Sensor**, **Control**, **Ruedas** o **Energía**. También pueden pulsar un cable en el mapa para ver de cerca los pines y su función. Identifiquen las etiquetas en las piezas de su Tortuga y marquen **Ya lo revisamos**. El contador registra lo que ustedes revisaron. Pidan al asesor que compruebe las conexiones antes de encender.
+- Con la pila y el USB desconectados, sigan los cables de **OUT1 y OUT2** hasta la rueda. Miren la Tortuga desde atrás, con el sensor al frente. En **Motores**, elijan la rueda de ese lado. La página 7 del instructivo muestra la izquierda. El mapa interactivo se adapta a la elección guardada. Si cambian el ajuste, vuelvan a cargar el programa.
+- El botón **PDF** abre la [hoja de conexiones para imprimir](Diagrama-Tortuga.pdf). Anoten la rueda de cada motor. También pueden abrir el mapa desde **Conexión** y regresar al puerto al cerrarlo. El mapa y los dos PDF funcionan sin internet.
 
-![Diagrama de conexiones en la guía de RoboTec Makers](imagenes/diagrama.png)
+![Mapa del sensor, el Nano, el controlador, los motores y la batería](imagenes/diagrama.png)
+
+**Prueben en equipo.** Una persona señala D2 en el Nano y otra busca TRIG en el sensor. ¿Por dónde regresa la respuesta? Pulsen **ECHO** para comprobarlo.
+
+![Paso del sensor con el cable TRIG resaltado](imagenes/sensor-cables.png)
 
 ## Un espacio para tu equipo
 
-Pulsa **Mi equipo** junto a **Nuevo programa**. Elige dos apodos, uno para tu equipo y otro para tu Tortuga. Puedes seguir con el programa y las insignias que ya tenías. La estrella indica tu nivel y los XP son puntos de experiencia.
+Al abrir la aplicación, RoboTeus les preguntará cómo se llama el equipo y qué nombre le dan a su Tortuga. Inventen los dos nombres juntos. Pueden pulsar **Ahora no** para empezar de inmediato. Para volver a ver el saludo, pulsen la estrella junto a **Nuevo programa** y elijan **Repetir bienvenida**.
+
+![RoboTeus recibe al equipo y le pide que invente un nombre](imagenes/bienvenida.png)
+
+Abran **Mi equipo** para cambiar esos nombres. Conservan su programa y las insignias que ya tenían. La estrella indica el nivel y los XP son puntos de experiencia.
 
 ![Nombres opcionales del equipo y de la Tortuga](imagenes/equipo.png)
 
-Para prestar la laptop, pulsa la estrella y elige **Nuevo equipo**. El otro grupo empieza con el tablero vacío y 0 XP. Al regresar, abre **Cambiar** y elige tu equipo. Recuperarás los bloques, el laberinto, los puntos y los récords guardados en esa cuenta de Windows. Son espacios compartidos en la laptop. Usa apodos y guarda una copia de tu programa con el disquete.
+Para prestar la laptop, pulsa la estrella y elige **Nuevo equipo**. El otro grupo empieza con el tablero vacío y 0 XP. Al regresar, abre **Cambiar** y elige tu equipo. Recuperarás los bloques, el laberinto, los puntos y los récords guardados en esa cuenta de Windows. Son espacios compartidos en la laptop. Guarden una copia de su programa con el disquete.
 
 ## Programa con RoboTeus
 
@@ -44,6 +53,20 @@ Encaja una acción debajo de **Al encender el robot**. Pulsa un número blanco p
 Pulsa **Pregúntame** junto a RoboTeus. En **¿Qué hará?** puedes leer tu programa paso a paso. **Dame una pista** te ayuda a detectar piezas sueltas, decisiones incompletas y movimientos sin tiempo para avanzar. Tras una prueba, abre **Última prueba** para revisar el resultado. En **Ganar XP** puedes saltar a una meta pendiente. Estas pistas se calculan en tu laptop y funcionan sin internet.
 
 ![RoboTeus interpreta un giro a la izquierda y otro a la derecha](imagenes/coach.png)
+
+### ¿Qué cambia si esperamos menos?
+
+En **Pregúntame → Ensaya conmigo**, RoboTeus recorre **Mi laberinto** con los bloques de su equipo durante un máximo de 20 segundos simulados. La línea azul muestra el recorrido, el círculo rojo marca un choque y la estrella indica la meta.
+
+![RoboTeus detecta que la Tortuga sigue avanzando mientras espera](imagenes/ensayo.png)
+
+Cuando RoboTeus proponga cambiar un valor, voten entre **Menos**, **Igual** y **Más**. La pregunta se refiere a los centímetros que recorrerá la Tortuga. Comparen la línea azul con la ruta de la copia en rosa. Fíjense en el tiempo, el punto final y la dirección. En el ejemplo, esperar 1.5 s en vez de 3 s deja espacio para girar.
+
+![El equipo compara el resultado original con una copia que espera la mitad](imagenes/comparar.png)
+
+Pulsen **Ver bloque** para encontrar la pieza en el editor. Ustedes deciden si quieren cambiar el valor. El ensayo deja intactos los bloques y el robot físico. Cuando prueben en el piso, comprueben las distancias con una regla.
+
+En **Pregúntame**, elijan **Silenciar solo la voz** si quieren conservar los sonidos de las cajas y los logros. El altavoz de la barra superior controla todos los sonidos.
 
 RoboTeus te da pistas dentro del editor. Pulsa **Otra pista** para pensar en otra forma de usar el bloque. Puedes ocultarlo con el ojo y recuperarlo con su cara en la esquina superior derecha. RoboTeus cambia de pose cuando encajas dos cajas, chocas o consigues una insignia. El altavoz junto a **Nuevo programa** activa o silencia los efectos y la voz. Pulsa **Salida del laberinto** para plegar o desplegar el reto. **Arduino Nano** abre la conexión USB.
 
@@ -125,7 +148,10 @@ Cada meta nueva te da **10 XP**. Supera otra vez una pista con un programa difer
 
 ## Construye tu laberinto
 
-1. Abre **Simulador → Retos → Mi laberinto** y elige **Desde arriba**. En **Piso**, escribe el lado de una baldosa del salón en centímetros. Prueba **10**, **15** o **25.5**. Si el piso es liso, usa una referencia de 10 cm. Revisa la cuadrícula y pulsa **Aplicar**.
+1. Abre **Simulador → Retos → Mi laberinto** y elige **Desde arriba**. Despliega **Piso**. En **Columnas**, cuenta los cuadros de izquierda a derecha. En **Filas**, cuéntalos de arriba abajo. Usa de 4 a 60 en cada dirección. Mide el lado de una baldosa en centímetros, de 5 a 80. Con **20 × 10** cuadros de **25 cm**, la pista mide **5 × 2.5 m**. Revisa la vista previa y pulsa **Aplicar**. Si una pieza quedaría fuera, muévela primero.
+
+   ![Vista previa de 20 columnas y 10 filas, con baldosas de 25 cm](imagenes/piso.png)
+
 2. Elige **Caja**. Pulsa **Un cuadro** para que ocupe una baldosa o escribe el **Ancho**, el **Fondo** y el **Alto** en centímetros. Pulsa **Enter** al terminar cada medida. Haz clic en el piso para colocar la caja.
 3. Para mover una caja, arrástrala y suéltala. También puedes hacer clic en la caja y después en su destino. Para ajustar su tamaño, selecciónala y cambia sus números. Con el **Imán** activo, acerca dos bordes hasta que la vista previa se ponga azul y diga **Bordes unidos**. Si se pone roja, busca un espacio libre.
 4. Para repetir una sección, mantén **Ctrl** y arrastra una caja. La original queda en su sitio. También puedes seleccionarla, pulsar **Duplicar** y hacer clic en el destino.
@@ -150,6 +176,12 @@ Pulsa **Medir** y marca dos puntos para conocer la distancia en centímetros. La
 | Deshacer o rehacer el último cambio | **Ctrl + Z** o **Ctrl + Y** |
 
 ![Vista previa de la copia con los atajos y los bordes unidos](imagenes/copia.png)
+
+En **Desde arriba** y **Plano 2D**, apunta a la parte de la pista que quieres ampliar y gira la rueda del ratón. Pulsa **Ver todo el piso** para recuperar la vista completa. Usa la versión **1.8.0 o posterior** en las laptops donde abras archivos con pisos personalizados.
+
+Si la imagen se traba, abre **Gráficos y rendimiento** junto a las cámaras. **3D automático** muestra el ensamble completo al acercarte. **3D ligero** reduce el detalle y limita el dibujo a 30 imágenes por segundo. **Plano 2D** permite construir y simular desde arriba sin gráficos 3D. Los tres usan las mismas medidas y tiempos del programa.
+
+![Selector de gráficos junto a las cámaras del simulador](imagenes/graficos.png)
 
 En **Mundo 3D** y **Ver robot**, arrastra con el botón izquierdo sobre una zona libre para girar la vista. Usa la rueda para acercarte. En la vista 3D, pulsa **Sensor** para mirar desde el frente de la Tortuga y **Desde arriba** para volver al plano. **Ultrasónico** muestra el alcance del sensor frontal. El punto naranja marca el primer eco. El indicador junto a RoboTeus muestra la distancia en centímetros o **Sin eco** si no hay una lectura.
 
