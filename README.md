@@ -2,14 +2,14 @@
 
 Programa el robot Tortuga con bloques, prueba tus ideas en un simulador 3D y llévalas al Arduino Nano por USB. La aplicación y las actividades están en español.
 
-**[Descargar RoboTec Makers 1.5.2 para Windows x64](https://github.com/GerardoDC14/RoboTec-Makers/releases/download/v1.5.2/RoboTec-Makers-1.5.2-Setup.exe)** · [Última versión disponible](https://github.com/GerardoDC14/RoboTec-Makers/releases/latest) · [Guía para asesores](TALLER.md)
+**[Descargar RoboTec Makers 1.5.3 para Windows x64](https://github.com/GerardoDC14/RoboTec-Makers/releases/download/v1.5.3/RoboTec-Makers-1.5.3-Setup.exe)** · [Última versión disponible](https://github.com/GerardoDC14/RoboTec-Makers/releases/latest) · [Guía para asesores](TALLER.md)
 
 ![Editor de bloques de RoboTec Makers con el reto de precisión y el laberinto](imagenes/editor.png)
 
 ## Instala en tu laptop
 
 1. Usa Windows 10 u 11 de 64 bits. Si ya usas RoboTec Makers, guarda tu programa en un archivo `.robotec` y cierra la aplicación.
-2. Descarga y ejecuta **RoboTec-Makers-1.5.2-Setup.exe**. En la página de descargas elige el archivo `.exe` en **Assets**. Los archivos `latest.yml` y `.blockmap` son para la aplicación. El ZIP y el TAR contienen la documentación.
+2. Descarga y ejecuta **RoboTec-Makers-1.5.3-Setup.exe**. En la página de descargas elige el archivo `.exe` en **Assets**. Los archivos `latest.yml` y `.blockmap` son para la aplicación. El ZIP y el TAR contienen la documentación.
 3. Si ves «¿Preparar esta computadora para conectar el Arduino Nano?», elige **Sí** con ayuda de tu asesor. Windows puede pedir permisos de administrador para preparar la conexión USB. El instalador de la aplicación carece de firma de editor. Comprueba el origen y el SHA-256 que aparece en la publicación.
 4. Abre **RoboTec Makers**. Puedes programar, simular y comprobar tus bloques sin conectar el robot. Una vez descargado el instalador, puedes trabajar sin internet.
 
@@ -17,7 +17,7 @@ El instalador incluye las herramientas de Arduino para el Nano clásico ATmega32
 
 ## Actualiza la aplicación
 
-Si usas la versión 1.5.0 o 1.5.1, instala la 1.5.2 una vez sobre tu versión actual. Guarda tu programa y cierra la aplicación antes de ejecutar el instalador.
+Si usas una versión anterior a la 1.5.2, instala la 1.5.3 una vez sobre tu versión actual. Guarda tu programa y cierra la aplicación antes de ejecutar el instalador.
 
 Desde la 1.5.2, RoboTec Makers busca versiones nuevas en GitHub al abrirse y cada seis horas mientras la aplicación sigue abierta. Con internet, descarga las actualizaciones en segundo plano y verifica su firma. Pulsa el número de versión junto a **RoboTec Makers** para buscar actualizaciones o ver el progreso. Cuando esté lista, guarda tu trabajo y pulsa **Actualizar y reiniciar**. Puedes dejarlo para después de clase.
 
@@ -31,11 +31,13 @@ Desde la 1.5.2, RoboTec Makers busca versiones nuevas en GitHub al abrirse y cad
 
 ## Pide una pista a Roboteus
 
-Roboteus te da consejos según los bloques que encajas y reacciona cuando pruebas el programa. Para cambiar de consejo pulsa **Otra pista**. Si necesitas más espacio en el panel, usa el icono del ojo. Puedes recuperarlo en **Guía del taller → Mostrar Roboteus**.
+Roboteus te da consejos según los bloques que encajas y reacciona cuando pruebas el programa. Pulsa **Otra pista** para recibir una pregunta sobre el bloque que elegiste. Si necesitas más espacio, ocúltalo con el ojo. Para que vuelva, pulsa **su cara con el signo + en la esquina superior derecha**. También puedes usar **Guía del taller → Mostrar Roboteus**.
 
 ## ¿Puedes frenar a 10 cm?
 
 La caja cambia de lugar en cada ronda. Encaja los bloques debajo de **Al encender el robot** y pulsa **Probar el reto**. Intenta que el robot termine de frente y a una distancia de entre 8 y 12 cm de la caja. Usa el mismo programa para las tres posiciones. Cuando lo consigas, mide el resultado en el piso con una regla.
+
+La franja verde marca la zona de 8 a 12 cm y la línea blanca indica la lectura del sensor. Cambia una sola cosa en los bloques y prueba de nuevo. Verás si frenaste más cerca o más lejos de los 10 cm respecto a tu última frenada con la caja en la misma posición. **Reiniciar serie**, abrir otro programa o cerrar la aplicación borra las comparaciones.
 
 ![Reto de precisión con lectura frontal de 10 cm](imagenes/reto.png)
 
@@ -45,7 +47,7 @@ En **Simulador**, elige **Desde arriba**. Escribe cuánto mide un lado de la bal
 
 - **Caja** ocupa una casilla. **A medida** te deja escribir el ancho, el fondo y el alto de cada caja. Haz clic para colocar su centro. Vuelve a seleccionarla para ajustar su posición o girarla 90°.
 - **Entrada** sitúa al robot y **Salida** marca la meta. Comprueba que los pasillos son más anchos que el robot, que mide unos 15 cm. Observa el abanico del ultrasónico y el punto naranja del primer eco.
-- **Probar programa** ejecuta los bloques. Guarda tu archivo `.robotec` con el disquete para conservar la pista y el programa.
+- **Probar programa** ejecuta los bloques. Activa **Rastro** para ver el camino que recorrió tu Tortuga. Puedes ocultar y recuperar los puntos azules incluso al pausar. Cada recorrido empieza sin marcas. Guarda tu archivo `.robotec` con el disquete para conservar la pista y el programa.
 
 ![Pista de baldosas de 10 cm y dos cajas con dimensiones propias](imagenes/pista.png)
 
