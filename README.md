@@ -2,14 +2,14 @@
 
 Programa el robot Tortuga con bloques, prueba tus ideas en un simulador 3D y llévalas al Arduino Nano por USB. La aplicación y las actividades están en español.
 
-**[Descargar RoboTec Makers 1.8.0 para Windows x64](https://github.com/GerardoDC14/RoboTec-Makers/releases/download/v1.8.0/RoboTec-Makers-1.8.0-Setup.exe)** · [Última versión disponible](https://github.com/GerardoDC14/RoboTec-Makers/releases/latest) · [Guía para asesores](TALLER.md)
+**[Descargar RoboTec Makers 1.8.1 para Windows x64](https://github.com/GerardoDC14/RoboTec-Makers/releases/download/v1.8.1/RoboTec-Makers-1.8.1-Setup.exe)** · [Última versión disponible](https://github.com/GerardoDC14/RoboTec-Makers/releases/latest) · [Guía para asesores](TALLER.md)
 
 ![El editor de RoboTec Makers con RoboTeus, el laberinto y la conexión al Nano](imagenes/editor.png)
 
 ## Instala en tu laptop
 
 1. Usa Windows 10 u 11 de 64 bits. Si ya usas RoboTec Makers, guarda tu programa en un archivo `.robotec` y cierra la aplicación.
-2. Descarga y ejecuta **RoboTec-Makers-1.8.0-Setup.exe**. En la página de descargas elige el archivo `.exe` en **Assets**. Los archivos `latest.yml` y `.blockmap` son para la aplicación. El ZIP y el TAR contienen la documentación.
+2. Descarga y ejecuta **RoboTec-Makers-1.8.1-Setup.exe**. En la página de descargas elige el archivo `.exe` en **Assets**. Los archivos `latest.yml` y `.blockmap` son para la aplicación. El ZIP y el TAR contienen la documentación.
 3. Si ves «¿Preparar esta computadora para conectar el Arduino Nano?», elige **Sí** con ayuda de tu asesor. Windows puede pedir permisos de administrador para preparar la conexión USB. El instalador de la aplicación carece de firma de editor. Comprueba el origen y el SHA-256 que aparece en la publicación.
 4. Busca la cara de RoboTeus sobre fondo azul en el menú Inicio y abre **RoboTec Makers**. Puedes programar, simular y comprobar tus bloques sin conectar el robot. Una vez descargado el instalador, puedes trabajar sin internet.
 
@@ -17,18 +17,23 @@ El instalador incluye las herramientas de Arduino para el Nano clásico ATmega32
 
 ## Actualiza la aplicación
 
-Si usas una versión anterior a la 1.5.2, instala la 1.8.0 una vez sobre tu versión actual. Guarda tu programa y cierra la aplicación antes de ejecutar el instalador.
+Si usas una versión anterior a la 1.5.2, instala la 1.8.1 una vez sobre tu versión actual. Guarda tu programa y cierra la aplicación antes de ejecutar el instalador.
 
 Desde la 1.5.2, RoboTec Makers busca versiones nuevas en GitHub al abrirse y cada seis horas mientras la aplicación sigue abierta. Con internet, descarga las actualizaciones en segundo plano y verifica su firma. Pulsa el número de versión junto a **RoboTec Makers** para buscar actualizaciones o ver el progreso. Cuando esté lista, guarda tu trabajo y pulsa **Actualizar y reiniciar**. Puedes dejarlo para después de clase.
 
 ## Arma y conecta tu Tortuga
 
 - Abre **Guía del taller → Instructivo** para consultar las siete páginas de armado. Elige una sección en la lista o avanza con las flechas. Pulsa **Al ancho** para ampliar las piezas. La aplicación recuerda la última página.
+- Orienten el **Nano con el USB hacia arriba** y el **L298N con el disipador negro hacia abajo**. En el mapa, las etiquetas azules y moradas sobre el controlador indican el pin D del Nano que le corresponde a cada cable. Por ejemplo, al pulsar **D9** verán la ruta completa hasta **IN3**.
 - Pulsen **Diagrama → Paso a paso**. Elijan **Sensor**, **Control**, **Ruedas** o **Energía**. También pueden pulsar un cable en el mapa para ver de cerca los pines y su función. Identifiquen las etiquetas en las piezas de su Tortuga y marquen **Ya lo revisamos**. El contador registra lo que ustedes revisaron. Pidan al asesor que compruebe las conexiones antes de encender.
 - Con la pila y el USB desconectados, sigan los cables de **OUT1 y OUT2** hasta la rueda. Miren la Tortuga desde atrás, con el sensor al frente. En **Motores**, elijan la rueda de ese lado. La página 7 del instructivo muestra la izquierda. El mapa interactivo se adapta a la elección guardada. Si cambian el ajuste, vuelvan a cargar el programa.
 - El botón **PDF** abre la [hoja de conexiones para imprimir](Diagrama-Tortuga.pdf). Anoten la rueda de cada motor. También pueden abrir el mapa desde **Conexión** y regresar al puerto al cerrarlo. El mapa y los dos PDF funcionan sin internet.
 
 ![Mapa del sensor, el Nano, el controlador, los motores y la batería](imagenes/diagrama.png)
+
+**¿De dónde recibe energía el Nano?** En este kit, el cable rojo va de la salida regulada de **5V del L298N** al pin **5V del Nano**, cuarto desde abajo en la fila izquierda. Dejen VIN libre. El cable de GND une ambas placas. Abran **Diagrama → Energía** y pulsen **Escuchar explicación**. El asesor debe [verificar el módulo y medir la salida](TALLER.md#revisen-juntos-las-conexiones) antes de unir los pines.
+
+![Recorrido de la salida de 5 V al pin 5V del Nano](imagenes/energia.png)
 
 **Prueben en equipo.** Una persona señala D2 en el Nano y otra busca TRIG en el sensor. ¿Por dónde regresa la respuesta? Pulsen **ECHO** para comprobarlo.
 
@@ -66,7 +71,16 @@ Cuando RoboTeus proponga cambiar un valor, voten entre **Menos**, **Igual** y **
 
 Pulsen **Ver bloque** para encontrar la pieza en el editor. Ustedes deciden si quieren cambiar el valor. El ensayo deja intactos los bloques y el robot físico. Cuando prueben en el piso, comprueben las distancias con una regla.
 
-En **Pregúntame**, elijan **Silenciar solo la voz** si quieren conservar los sonidos de las cajas y los logros. El altavoz de la barra superior controla todos los sonidos.
+Pulsen el altavoz junto a **RoboTeus** para escuchar una pista sobre sus bloques. En el simulador, **Escuchar pista** da una idea sobre la última prueba. Si chocaron durante «Esperar», miren qué seguían haciendo las ruedas. Cambien solo el tiempo de espera, prueben de nuevo y revisen **Pregúntame → Última prueba**.
+
+![RoboTeus explica por qué la Tortuga siguió rodando](imagenes/ayuda-choque.png)
+
+En **Pregúntame**, elijan cómo escuchar a RoboTeus. Las explicaciones funcionan sin internet y pueden detenerse en cualquier momento.
+
+- **Momentos clave**. RoboTeus puede saludar, ayudar tras otro choque en la misma pista o celebrar una meta. Espera al menos 75 segundos entre intervenciones automáticas y evita repetir el mismo tipo de aviso en la sesión.
+- **Solo cuando lo pida**. Pulsen el altavoz para pedir una explicación.
+- **Sonido clásico**. Se escucha la señal breve de RoboTeus. Lean la pista en pantalla.
+- **Silenciar solo la voz** conserva los sonidos de las cajas y los logros. El altavoz superior controla todos los sonidos.
 
 RoboTeus te da pistas dentro del editor. Pulsa **Otra pista** para pensar en otra forma de usar el bloque. Puedes ocultarlo con el ojo y recuperarlo con su cara en la esquina superior derecha. RoboTeus cambia de pose cuando encajas dos cajas, chocas o consigues una insignia. El altavoz junto a **Nuevo programa** activa o silencia los efectos y la voz. Pulsa **Salida del laberinto** para plegar o desplegar el reto. **Arduino Nano** abre la conexión USB.
 
@@ -195,8 +209,8 @@ Cuando termines una simulación con tus bloques y aparezca **Probar en mi robot*
 
 ![Pasos para probar el programa del simulador en la Tortuga](imagenes/conecta.png)
 
-Con los motores apagados y las ruedas levantadas, conecta un cable USB de datos. Elige el puerto en **Conexión**, pulsa **Cargar al robot** y espera la confirmación de carga. La opción **Comprobar** revisa tu programa sin enviarlo.
+Con ayuda de tu asesor, levanta las ruedas, desconecta la pila y retira el cable de 5 V entre las placas. Después conecta un cable USB de datos. Elige el puerto en **Conexión**, pulsa **Cargar al robot** y espera la confirmación de carga. La opción **Comprobar** revisa tu programa sin enviarlo.
 
-Con ayuda del asesor, prueba el sentido de las ruedas antes de bajar el robot al piso. Si una gira al revés, abre **Motores**, invierte ese lado, guarda y vuelve a cargar los bloques. Los ajustes quedan en esa computadora.
+Tras la confirmación, desconecta el USB. Con ayuda del asesor, restablece el cable de 5 V antes de conectar la pila. Prueba el sentido de las ruedas antes de bajar el robot al piso. Si una gira al revés, abre **Motores**, invierte ese lado, guarda y vuelve a cargar los bloques. Los ajustes quedan en esa computadora.
 
 Si un bloque se queda pegado al puntero, pulsa **Esc** y usa **Deshacer** si lo necesitas. Encontrarás más ayuda en **Guía del taller** dentro de la aplicación.

@@ -14,9 +14,18 @@
 
 Pueden [imprimir una hoja por mesa](Diagrama-Tortuga.pdf) o abrir **Diagrama → Paso a paso**. Incluso con los robots armados, pidan al equipo que siga las señales de D2 y D3 y localice los cables de cada rueda. Las 16 marcas sirven para llevar la cuenta del repaso. La aplicación muestra la configuración guardada y no detecta automáticamente el cableado.
 
-Con la batería y el USB desconectados, identifiquen las etiquetas en la placa real. El mapa agrupa pines por función. En el [Nano clásico](https://docs.arduino.cc/resources/pinouts/A000005-full-pinout.pdf), verifiquen D5 y D6 para controlar la potencia. Comprueben VCC, TRIG, ECHO y GND en el [HC-SR04](https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf).
+Con la batería y el USB desconectados, identifiquen las etiquetas en la placa real. Orienta el Nano con el USB hacia arriba y el L298N con el disipador negro hacia abajo, como en la página 6 del instructivo. De izquierda a derecha, la fila de seis pines se lee **ENB, IN4, IN3, IN2, IN1, ENA**. En el [Nano clásico](https://docs.arduino.cc/resources/pinouts/A000005-full-pinout.pdf), verifiquen D5 y D6 para controlar la potencia. Comprueben VCC, TRIG, ECHO y GND en el [HC-SR04](https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf).
 
-El asesor verifica el voltaje del kit y el regulador del controlador antes de conectar la alimentación. La marca 12V del diagrama identifica el borne de potencia. En el [módulo L298N de referencia](https://docs.sunfounder.com/projects/sf-components/en/latest/component_l298n_module.html), la función del borne de 5 V depende del puente del regulador. Comprueben la variante de cada placa, mantengan una tierra común y eviten unir dos salidas de 5 V.
+**Antes de alimentar la Tortuga, el asesor revisa la placa y las etiquetas.** Las indicaciones corresponden al módulo del kit con **5V · GND · 12V** de izquierda a derecha, visto con el disipador hacia abajo. Si la serigrafía o la placa cambian, consulta la documentación de esa variante antes de continuar.
+
+1. Con las fuentes desconectadas, retira solo los puentes de ENA y ENB para poder regular la velocidad. Conserva el puente **5V-EN** del regulador en el [módulo compatible](https://docs.sunfounder.com/projects/sf-components/en/latest/component_l298n_module.html). Confirma la polaridad, el rango de entrada y la capacidad del regulador para el Nano y el sensor.
+2. Con el Nano y el sensor aislados, lleva el positivo del portapilas por el interruptor al borne 12V y el negativo a GND. La marca 12V identifica la entrada de potencia. Usa la batería indicada para el kit. El asesor mide la tensión del borne 5V respecto a GND. Continúa solo si hay una salida regulada y estable de 5 V. Desconecta la batería antes de tocar el cableado.
+3. Conecta la salida de 5 V al pin [5V del Nano clásico](https://docs.arduino.cc/resources/datasheets/A000005-datasheet.pdf). Deja VIN libre. Comparte la fila de 5V de la protoboard con VCC del sensor. Une GND del controlador, el Nano y el sensor.
+4. Antes de usar el USB, desconecta la batería y retira el cable de 5 V entre las placas. Al terminar, quita el USB antes de restablecer ese cable y vuelve a conectar la batería al final. Nunca unas dos salidas de 5 V.
+
+## Pistas para conversar en equipo
+
+Para trabajar en un salón con varias laptops, elijan **Pregúntame → Solo cuando lo pida**. Después de un choque, pidan al equipo localizar el bloque activo en **Revisar choque**. Escuchen la pista, propongan un cambio y prueben en la misma pista. En **Última prueba**, RoboTeus compara dos choques consecutivos si se mantienen la pista y los ajustes. Recorrer más centímetros no garantiza estar más cerca de la salida. Pidan al equipo justificar su respuesta en el mapa.
 
 ## Taller exprés · 75 minutos
 
@@ -33,7 +42,7 @@ Abre **Simulador → Retos → Taller exprés**. Invita a cada equipo a distribu
 | 45–65 | Intenten llegar a la bandera. Tras un choque, usen **Revisar choque**. Vuelvan a los bloques y prueben **Pregúntame → Ensaya conmigo**. | ¿Qué cambiarían para el siguiente intento? |
 | 65–75 | Guarden el proyecto, comprueben los bloques y carguen el programa con ayuda del asesor. | ¿Dónde cambió el recorrido al pasar al piso? |
 
-Para cargar, apaguen la alimentación de los motores y levanten las ruedas. Seleccionen el puerto del Nano y esperen el mensaje de éxito. Desconecten el USB, coloquen el robot en la entrada con el camino libre y enciendan los motores con ayuda del asesor.
+Para cargar, levanten las ruedas, desconecten la batería y retiren el cable de 5 V entre las placas. Conecten el USB. Seleccionen el puerto del Nano y esperen el mensaje de éxito. Desconecten el USB, restablezcan el cable de 5 V, conecten la batería, coloquen el robot en la entrada con el camino libre y enciendan los motores con ayuda del asesor.
 
 **Una pregunta para los cuatro integrantes.** En **Ensaya conmigo**, una persona lee los bloques, otra predice si cambiar el valor propuesto aumentará o reducirá la distancia, la tercera compara los centímetros y la cuarta explica qué haría en la pista. Cambien de rol en la siguiente ronda. El ensayo se limita a los primeros 20 segundos de **Mi laberinto** y conserva el programa. **Ver bloque** señala qué pieza pueden ajustar.
 
