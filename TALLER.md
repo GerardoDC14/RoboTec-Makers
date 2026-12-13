@@ -29,11 +29,13 @@ Para presentar los bloques, abre **Simulador → Retos → ¿Qué pasará?**. Ca
 
 Para probar su propio programa, elijan **Retos → Frena a 10 cm**. Activen **Cámara lenta** y pulsen **Pausar** cuando se ilumine una decisión. Pide que lean la distancia en centímetros y señalen qué bloque se ejecutará después. Para probar otra distancia, elijan **Retos → Caja sorpresa → Mover la caja**. Si los sonidos distraen, pueden silenciarlos con el altavoz de la barra superior.
 
-Si queda tiempo, propón **Estaciona**. Pide que ajusten la espera en centésimas de segundo y comparen dos intentos. En **Mi laberinto**, midan dos cajas diferentes y únanlas con el **Imán** de **Caja a medida**. Pidan a otra persona de la mesa que elija el rumbo de salida usando el dibujo de la Tortuga. El sensor azul señala el frente.
+Si queda tiempo, propón **Estaciona**. Pide que ajusten la espera en centésimas de segundo y comparen dos intentos. En **Mi laberinto**, abre **Piso** para indicar el lado de una baldosa. Con **Caja**, pide al grupo que reproduzca dos cajas distintas y que las una al ver **Bordes unidos**. Propón que construyan un pasillo con **Ctrl + arrastrar**. Pueden girar la copia con **Espacio** y apagar o activar el imán con **M**. Pidan a otra persona de la mesa que elija el rumbo de salida usando el dibujo de la Tortuga. El sensor azul señala el frente.
 
 **Insignias** muestra ocho metas y conserva los logros de esa cuenta de Windows en la laptop. Úsalas para conversar sobre lo que hizo el grupo. Para calificar una prueba física, toma las medidas con la regla y usa la tabla siguiente.
 
 ## Cómo arbitrar
+
+Al terminar una prueba con sus bloques, invítalos a pulsar **Probar en mi robot** cuando aparezca. Pide que vuelvan al editor, guarden su programa y pulsen **Comprobar** antes de conectar el Nano.
 
 Marca la posición inicial desde la cara frontal del sensor hasta la cara de la caja. Antes de cada carga, apaga la alimentación de los motores y levanta las ruedas. Espera el aviso verde de carga terminada. Haz las pruebas en el piso, con un asesor a cargo del interruptor y sin manos ni pies delante del robot. Si el robot pierde la caja, corta la alimentación. Un sensor sin eco puede interpretarse como camino libre.
 

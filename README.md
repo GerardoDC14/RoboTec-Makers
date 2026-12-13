@@ -2,14 +2,14 @@
 
 Programa el robot Tortuga con bloques, prueba tus ideas en un simulador 3D y llévalas al Arduino Nano por USB. La aplicación y las actividades están en español.
 
-**[Descargar RoboTec Makers 1.5.5 para Windows x64](https://github.com/GerardoDC14/RoboTec-Makers/releases/download/v1.5.5/RoboTec-Makers-1.5.5-Setup.exe)** · [Última versión disponible](https://github.com/GerardoDC14/RoboTec-Makers/releases/latest) · [Guía para asesores](TALLER.md)
+**[Descargar RoboTec Makers 1.5.6 para Windows x64](https://github.com/GerardoDC14/RoboTec-Makers/releases/download/v1.5.6/RoboTec-Makers-1.5.6-Setup.exe)** · [Última versión disponible](https://github.com/GerardoDC14/RoboTec-Makers/releases/latest) · [Guía para asesores](TALLER.md)
 
 ![El editor de RoboTec Makers con Roboteus, el laberinto y la conexión al Nano](imagenes/editor.png)
 
 ## Instala en tu laptop
 
 1. Usa Windows 10 u 11 de 64 bits. Si ya usas RoboTec Makers, guarda tu programa en un archivo `.robotec` y cierra la aplicación.
-2. Descarga y ejecuta **RoboTec-Makers-1.5.5-Setup.exe**. En la página de descargas elige el archivo `.exe` en **Assets**. Los archivos `latest.yml` y `.blockmap` son para la aplicación. El ZIP y el TAR contienen la documentación.
+2. Descarga y ejecuta **RoboTec-Makers-1.5.6-Setup.exe**. En la página de descargas elige el archivo `.exe` en **Assets**. Los archivos `latest.yml` y `.blockmap` son para la aplicación. El ZIP y el TAR contienen la documentación.
 3. Si ves «¿Preparar esta computadora para conectar el Arduino Nano?», elige **Sí** con ayuda de tu asesor. Windows puede pedir permisos de administrador para preparar la conexión USB. El instalador de la aplicación carece de firma de editor. Comprueba el origen y el SHA-256 que aparece en la publicación.
 4. Abre **RoboTec Makers**. Puedes programar, simular y comprobar tus bloques sin conectar el robot. Una vez descargado el instalador, puedes trabajar sin internet.
 
@@ -17,7 +17,7 @@ El instalador incluye las herramientas de Arduino para el Nano clásico ATmega32
 
 ## Actualiza la aplicación
 
-Si usas una versión anterior a la 1.5.2, instala la 1.5.5 una vez sobre tu versión actual. Guarda tu programa y cierra la aplicación antes de ejecutar el instalador.
+Si usas una versión anterior a la 1.5.2, instala la 1.5.6 una vez sobre tu versión actual. Guarda tu programa y cierra la aplicación antes de ejecutar el instalador.
 
 Desde la 1.5.2, RoboTec Makers busca versiones nuevas en GitHub al abrirse y cada seis horas mientras la aplicación sigue abierta. Con internet, descarga las actualizaciones en segundo plano y verifica su firma. Pulsa el número de versión junto a **RoboTec Makers** para buscar actualizaciones o ver el progreso. Cuando esté lista, guarda tu trabajo y pulsa **Actualizar y reiniciar**. Puedes dejarlo para después de clase.
 
@@ -33,7 +33,7 @@ Desde la 1.5.2, RoboTec Makers busca versiones nuevas en GitHub al abrirse y cad
 
 Encaja una acción debajo de **Al encender el robot**. Pulsa un número blanco para cambiarlo. Prueba con **0.71**, **0.75** y **0.81** segundos o un límite de **11.5 cm**. Puedes escribir punto o coma. Los bloques admiten hasta tres decimales en segundos y dos en centímetros. Comprueba con una regla qué tan cerca queda el robot de verdad.
 
-Roboteus te da pistas dentro del editor. Pulsa **Otra pista** para pensar en otra forma de usar el bloque. Puedes ocultarlo con el ojo y recuperarlo con su cara en la esquina superior derecha. El altavoz junto a **Nuevo programa** activa o silencia los efectos y la voz. Pulsa **Salida del laberinto** para plegar o desplegar el reto. **Arduino Nano** abre la conexión USB.
+Roboteus te da pistas dentro del editor. Pulsa **Otra pista** para pensar en otra forma de usar el bloque. Puedes ocultarlo con el ojo y recuperarlo con su cara en la esquina superior derecha. Roboteus cambia de pose cuando encajas dos cajas, chocas o consigues una insignia. El altavoz junto a **Nuevo programa** activa o silencia los efectos y la voz. Pulsa **Salida del laberinto** para plegar o desplegar el reto. **Arduino Nano** abre la conexión USB.
 
 ## Elige un reto
 
@@ -61,21 +61,37 @@ En **¿Qué pasará?**, prueba los tres ejemplos. Si aciertas una vez, ganas **B
 
 ## Construye tu laberinto
 
-1. Abre **Simulador → Retos → Mi laberinto**. Elige **Desde arriba**. Escribe cuánto mide el lado de una baldosa en centímetros, por ejemplo **10**, **15** o **25.5**. Revisa la vista previa y pulsa **Aplicar**. Si el piso es liso, usa una referencia de 10 cm.
-2. Usa **Caja de casilla** para llenar un cuadro o **Caja a medida** para escribir el ancho, el fondo y el alto. Con el **Imán** activo, acerca la caja a otra hasta que la vista previa se ponga azul y veas **Bordes unidos**. Haz clic para colocarla. Apaga el imán si quieres dejar un hueco pequeño.
-3. Pulsa una caja para editarla. Prueba **Girar 90°** o la tecla **R**. Pulsa en el piso para mover el centro o escribe las coordenadas de la esquina superior izquierda. El verde indica dónde quedará y el rojo señala un problema. Pulsa **Aplicar cambios** o **Cancelar**. También puedes cancelar con **Esc**.
-4. Con **Mover entrada** y **Mover salida**, elige dos casillas libres. Usa las flechas alrededor del dibujo de la Tortuga para cambiar su orientación. El sensor azul indica el frente. Deja pasillos más anchos que el robot, que mide unos 15.4 cm de ancho.
-5. Pulsa **Probar programa**. Con **Rastro** verás el recorrido en azul. Guarda los bloques y el laberinto juntos en un archivo `.robotec` con el disquete.
+1. Abre **Simulador → Retos → Mi laberinto** y elige **Desde arriba**. En **Piso**, escribe el lado de una baldosa del salón en centímetros. Prueba **10**, **15** o **25.5**. Si el piso es liso, usa una referencia de 10 cm. Revisa la cuadrícula y pulsa **Aplicar**.
+2. Elige **Caja**. Pulsa **Un cuadro** para que ocupe una baldosa o escribe el **Ancho**, el **Fondo** y el **Alto** en centímetros. Pulsa **Enter** al terminar cada medida. Haz clic en el piso para colocar la caja.
+3. Para mover una caja, arrástrala y suéltala. También puedes hacer clic en la caja y después en su destino. Para ajustar su tamaño, selecciónala y cambia sus números. Con el **Imán** activo, acerca dos bordes hasta que la vista previa se ponga azul y diga **Bordes unidos**. Si se pone roja, busca un espacio libre.
+4. Para repetir una sección, mantén **Ctrl** y arrastra una caja. La original queda en su sitio. También puedes seleccionarla, pulsar **Duplicar** y hacer clic en el destino.
+5. Usa **Mover entrada** y **Mover salida** para elegir dos cuadros libres. Elige la orientación con las flechas alrededor de la Tortuga. El sensor azul indica el frente. Deja pasillos más anchos que el robot, que mide unos 15.4 cm de ancho.
+6. Pulsa **Probar programa**. Activa **Rastro** para ver por dónde pasó. Guarda los bloques y el laberinto juntos en un archivo `.robotec` con el disquete.
 
-![Una caja de 32.5 por 17.5 cm encaja junto a otra de una casilla](imagenes/iman.png)
+![Una caja de 32.5 por 17.5 cm encaja junto a otra de un cuadro](imagenes/iman.png)
 
-En **Mundo 3D** y **Ver robot**, mantén pulsado el botón izquierdo y arrastra para girar la vista. Usa la rueda para acercarte. **Ultrasónico** muestra el alcance del sensor frontal. El punto naranja marca el primer eco. El indicador junto a Roboteus muestra la distancia en centímetros o **Sin eco** si no hay una lectura.
+| Mientras construyes | Atajo |
+| --- | --- |
+| Duplicar una caja | **Ctrl + arrastrar** o **Ctrl + D** y clic en el destino |
+| Girar la caja 90° | **Espacio** o **R** |
+| Activar o desactivar el imán | **M** |
+| Soltar la selección o cancelar un arrastre | **Esc** |
+| Borrar la caja seleccionada | **Supr** |
+| Deshacer o rehacer el último cambio | **Ctrl + Z** o **Ctrl + Y** |
+
+![Vista previa de la copia con los atajos y los bordes unidos](imagenes/copia.png)
+
+En **Mundo 3D** y **Ver robot**, arrastra con el botón izquierdo sobre una zona libre para girar la vista. Usa la rueda para acercarte. **Ultrasónico** muestra el alcance del sensor frontal. El punto naranja marca el primer eco. El indicador junto a Roboteus muestra la distancia en centímetros o **Sin eco** si no hay una lectura.
 
 ![Tortuga orientada y cajas alineadas en el simulador](imagenes/pista.png)
 
 ![Vista de la Tortuga desde el frente y dibujo de la dirección de salida](imagenes/tortuga.png)
 
 ## Prueba en el robot
+
+Cuando termines una simulación con tus bloques y aparezca **Probar en mi robot**, púlsalo para ver los pasos. Elige **Ir al editor**, guarda tu trabajo y pulsa **Comprobar**. La carga por USB requiere tu confirmación en el editor.
+
+![Pasos para probar el programa del simulador en la Tortuga](imagenes/conecta.png)
 
 Con los motores apagados y las ruedas levantadas, conecta un cable USB de datos. Elige el puerto en **Conexión**, pulsa **Cargar al robot** y espera la confirmación de carga. La opción **Comprobar** revisa tu programa sin enviarlo.
 
