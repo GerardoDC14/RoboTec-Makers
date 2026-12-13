@@ -2,14 +2,14 @@
 
 Programa el robot Tortuga con bloques, prueba tus ideas en un simulador 3D y llévalas al Arduino Nano por USB. La aplicación y las actividades están en español.
 
-**[Descargar RoboTec Makers 1.6.0 para Windows x64](https://github.com/GerardoDC14/RoboTec-Makers/releases/download/v1.6.0/RoboTec-Makers-1.6.0-Setup.exe)** · [Última versión disponible](https://github.com/GerardoDC14/RoboTec-Makers/releases/latest) · [Guía para asesores](TALLER.md)
+**[Descargar RoboTec Makers 1.7.0 para Windows x64](https://github.com/GerardoDC14/RoboTec-Makers/releases/download/v1.7.0/RoboTec-Makers-1.7.0-Setup.exe)** · [Última versión disponible](https://github.com/GerardoDC14/RoboTec-Makers/releases/latest) · [Guía para asesores](TALLER.md)
 
 ![El editor de RoboTec Makers con RoboTeus, el laberinto y la conexión al Nano](imagenes/editor.png)
 
 ## Instala en tu laptop
 
 1. Usa Windows 10 u 11 de 64 bits. Si ya usas RoboTec Makers, guarda tu programa en un archivo `.robotec` y cierra la aplicación.
-2. Descarga y ejecuta **RoboTec-Makers-1.6.0-Setup.exe**. En la página de descargas elige el archivo `.exe` en **Assets**. Los archivos `latest.yml` y `.blockmap` son para la aplicación. El ZIP y el TAR contienen la documentación.
+2. Descarga y ejecuta **RoboTec-Makers-1.7.0-Setup.exe**. En la página de descargas elige el archivo `.exe` en **Assets**. Los archivos `latest.yml` y `.blockmap` son para la aplicación. El ZIP y el TAR contienen la documentación.
 3. Si ves «¿Preparar esta computadora para conectar el Arduino Nano?», elige **Sí** con ayuda de tu asesor. Windows puede pedir permisos de administrador para preparar la conexión USB. El instalador de la aplicación carece de firma de editor. Comprueba el origen y el SHA-256 que aparece en la publicación.
 4. Busca la cara de RoboTeus sobre fondo azul en el menú Inicio y abre **RoboTec Makers**. Puedes programar, simular y comprobar tus bloques sin conectar el robot. Una vez descargado el instalador, puedes trabajar sin internet.
 
@@ -17,7 +17,7 @@ El instalador incluye las herramientas de Arduino para el Nano clásico ATmega32
 
 ## Actualiza la aplicación
 
-Si usas una versión anterior a la 1.5.2, instala la 1.6.0 una vez sobre tu versión actual. Guarda tu programa y cierra la aplicación antes de ejecutar el instalador.
+Si usas una versión anterior a la 1.5.2, instala la 1.7.0 una vez sobre tu versión actual. Guarda tu programa y cierra la aplicación antes de ejecutar el instalador.
 
 Desde la 1.5.2, RoboTec Makers busca versiones nuevas en GitHub al abrirse y cada seis horas mientras la aplicación sigue abierta. Con internet, descarga las actualizaciones en segundo plano y verifica su firma. Pulsa el número de versión junto a **RoboTec Makers** para buscar actualizaciones o ver el progreso. Cuando esté lista, guarda tu trabajo y pulsa **Actualizar y reiniciar**. Puedes dejarlo para después de clase.
 
@@ -29,21 +29,41 @@ Desde la 1.5.2, RoboTec Makers busca versiones nuevas en GitHub al abrirse y cad
 
 ![Diagrama de conexiones en la guía de RoboTec Makers](imagenes/diagrama.png)
 
+## Un espacio para tu equipo
+
+Pulsa **Mi equipo** junto a **Nuevo programa**. Elige dos apodos, uno para tu equipo y otro para tu Tortuga. Puedes seguir con el programa y las insignias que ya tenías. La estrella indica tu nivel y los XP son puntos de experiencia.
+
+![Nombres opcionales del equipo y de la Tortuga](imagenes/equipo.png)
+
+Para prestar la laptop, pulsa la estrella y elige **Nuevo equipo**. El otro grupo empieza con el tablero vacío y 0 XP. Al regresar, abre **Cambiar** y elige tu equipo. Recuperarás los bloques, el laberinto, los puntos y los récords guardados en esa cuenta de Windows. Son espacios compartidos en la laptop. Usa apodos y guarda una copia de tu programa con el disquete.
+
 ## Programa con RoboTeus
 
 Encaja una acción debajo de **Al encender el robot**. Pulsa un número blanco para cambiarlo. Prueba con **0.71**, **0.75** y **0.81** segundos o un límite de **11.5 cm**. Puedes escribir punto o coma. Los bloques admiten hasta tres decimales en segundos y dos en centímetros. Comprueba con una regla qué tan cerca queda el robot de verdad.
+
+Pulsa **Pregúntame** junto a RoboTeus. En **¿Qué hará?** puedes leer tu programa paso a paso. **Dame una pista** te ayuda a detectar piezas sueltas, decisiones incompletas y movimientos sin tiempo para avanzar. Tras una prueba, abre **Última prueba** para revisar el resultado. En **Ganar XP** puedes saltar a una meta pendiente. Estas pistas se calculan en tu laptop y funcionan sin internet.
+
+![RoboTeus interpreta un giro a la izquierda y otro a la derecha](imagenes/coach.png)
 
 RoboTeus te da pistas dentro del editor. Pulsa **Otra pista** para pensar en otra forma de usar el bloque. Puedes ocultarlo con el ojo y recuperarlo con su cara en la esquina superior derecha. RoboTeus cambia de pose cuando encajas dos cajas, chocas o consigues una insignia. El altavoz junto a **Nuevo programa** activa o silencia los efectos y la voz. Pulsa **Salida del laberinto** para plegar o desplegar el reto. **Arduino Nano** abre la conexión USB.
 
 Al final de la lista, pulsa **Más bloques** cuando quieras probar algo nuevo. Puedes encender el **LED del Nano**, esperar o repetir hasta que se cumpla una condición y combinar preguntas con **y**, **o** y **no**. Los bloques **Avanzar ≈ cm** y **Girar ≈ °** estiman los movimientos por tiempo. La batería, el piso y las ruedas cambian el resultado. Para compartir proyectos con estos bloques, usa RoboTec Makers 1.6.0 o posterior.
 
-**¿Cómo gira sin medir el ángulo?** Con los ajustes iniciales, **Girar a la izquierda ≈ 90°** da al Nano las mismas instrucciones que **Girar a la izquierda al 60 % → Esperar 0.642 s → Detener**. Una rueda avanza y la otra retrocede. El Nano mide el tiempo y no recibe una lectura del ángulo. Prueba el giro con espacio libre. Si gira de más, acorta la espera. Si le falta giro, alárgala. Una Tortuga puede necesitar un tiempo diferente al de otra.
+### Ajusta los giros de cada Tortuga
+
+1. Abre **Motores**. Busca la etiqueta de tu robot en **Tortuga física** o elige **Otra Tortuga** y ponle un nombre. Cada robot conserva sus porcentajes, sentidos y tiempos en esa laptop. Comprueba cuál elegiste antes de cargar.
+2. Con ayuda de tu asesor, prueba **Girar ≈ 90°** a la izquierda en un espacio libre. El programa hace girar las ruedas en sentidos opuestos al 60 % de potencia nominal durante 0.642 s al inicio. Si se pasa de la esquina, reduce los segundos. Si se queda corto, auméntalos. Repite hacia la derecha.
+3. Escribe los dos tiempos en segundos, de 0.05 a 10, con hasta tres decimales. Elige un ángulo para ver el cálculo de cada lado. Pulsa **Guardar ajustes** y vuelve a cargar los bloques al Nano.
+
+![Tiempos de giro a la izquierda y a la derecha, con un ejemplo de 180 grados](imagenes/motores.png)
+
+Si tu Tortuga tarda 0.8 s en girar 90° a la izquierda y 0.71 s a la derecha, para girar 45° usará 0.4 s a la izquierda o 0.355 s a la derecha. **Girar ≈** multiplica los segundos del lado elegido por el ángulo y divide entre 90. Después frena. En el giro libre tú eliges la potencia y el tiempo con **Esperar**. El Nano controla la duración. El ángulo real puede cambiar con el piso, los porcentajes de potencia o la batería.
 
 ## Elige un reto
 
 Abre **Simulador → Retos**. En **Taller exprés** puedes seguir seis pasos en 75 minutos. También puedes elegir cualquier pista por tu cuenta. Cambiar de reto conserva tu laberinto. Para modificar tu programa, pulsa **Volver a bloques**.
 
-![Selector de pistas del simulador con las seis actividades principales](imagenes/retos.png)
+![Selector de pistas del simulador con las once actividades](imagenes/retos.png)
 
 | Reto | ¿Qué tienes que hacer? |
 | --- | --- |
@@ -53,16 +73,15 @@ Abre **Simulador → Retos**. En **Taller exprés** puedes seguir seis pasos en 
 | **Estaciona** | Detén toda la Tortuga en el garaje verde. Termina el programa o mantén las ruedas quietas un segundo. |
 | **Contrarreloj** | Llega a la bandera en la recta o en tu laberinto. Cambia un bloque e intenta mejorar tu marca. |
 | **¿Qué pasará?** | Observa los bloques de ejemplo y la pista de RoboTeus. Elige un resultado y comprueba tu predicción. |
+| **Semáforo** | Detente en la franja un segundo. Cuando se encienda el verde, sigue hasta la bandera. |
+| **Entrega especial** | Recoge el paquete pasando por el cuadro marcado y detente dentro de la meta. |
+| **Zigzag** | Esquiva las cajas y cruza las puertas 1, 2 y 3 en orden. Después llega a la bandera. |
+| **Laberinto sorpresa** | Resuelve tres curvas con el mismo programa. |
+| **Desafío perfecto** | Llega con cinco bloques como máximo. Las condiciones cuentan y el bloque de inicio es gratis. |
 
-En **¿Qué pasará?**, prueba los tres ejemplos. Si aciertas una vez, ganas **Buen ojo**. RoboTeus explica lo que ocurrió incluso si tu predicción fue diferente. Tus bloques y tu laberinto se conservan. En **Insignias** encontrarás las ocho metas y las que ya ganaste con tu cuenta de Windows.
+![Las tres puertas de Zigzag, con la primera iluminada](imagenes/zigzag.png)
 
-En **Más pistas**, elige una misión extra.
-
-- **Semáforo**. Detente un segundo en la franja y sigue hasta la bandera.
-- **Entrega especial**. Pasa por el paquete y detente en la meta.
-- **Slalom**. Cruza las tres puertas en orden y llega a la bandera.
-- **Laberinto sorpresa**. Resuelve tres curvas con el mismo programa.
-- **Desafío perfecto**. Encuentra la salida con cinco bloques como máximo. Las condiciones cuentan y el bloque de inicio es gratis.
+En **¿Qué pasará?**, prueba los tres ejemplos. Si aciertas una vez, ganas **Buen ojo**. RoboTeus explica lo que ocurrió incluso si tu predicción fue diferente. Tus bloques y tu laberinto se conservan.
 
 ## Reconoce tu pista en 3D
 
@@ -94,7 +113,13 @@ En **Contrarreloj**, elige **Recta corta** o **Mi laberinto**. Llega a la meta p
 
 ![Una Tortuga compara su avance con la marca de la vuelta anterior](imagenes/fantasma.png)
 
-Cada nueva insignia o meta suma **10 XP**. En **Insignias** revisa cuánto te falta para el siguiente nivel. Hay cinco niveles. Abre **Retos → Tortuga** para elegir el color, el rastro y el saludo de RoboTeus. Busca **Más formas de ganar XP** si quieres otra meta. Tus puntos y preferencias se guardan en esta laptop.
+## Sube de nivel con tu equipo
+
+En **Insignias** verás las **18 metas**, las instrucciones para conseguirlas y cuántos puntos te faltan para subir de nivel. Pulsa una tarjeta para abrir su reto o su herramienta. Prueba **Primera medida** marcando dos puntos distintos del piso con **Medir**. Para **Construcción en grupo**, coloca dos cajas, pulsa **Seleccionar** y toca las dos.
+
+![Las metas pendientes aparecen primero y RoboTeus recomienda la siguiente](imagenes/siguiente.png)
+
+Cada meta nueva te da **10 XP**. Supera otra vez una pista con un programa diferente para ganar **5 XP** por solución. Cambiar la posición de los bloques o abrir el mismo programa conserva el puntaje. Abre **Retos → Tortuga** para elegir el color, el rastro y el saludo de RoboTeus. Al llegar a 130 XP se desbloquean todos los estilos. Puedes seguir subiendo un nivel por cada 50 XP adicionales.
 
 ![Colores y saludos disponibles para personalizar la simulación](imagenes/pintura.png)
 

@@ -1,5 +1,12 @@
 # RoboTec Makers · Guía para el taller
 
+## Prepara las laptops
+
+- **Antes de la clase** identifica las Tortugas con una etiqueta y comprueba en **Motores** que esté seleccionada la ficha del robot de cada mesa. Los ajustes del robot físico se comparten entre los equipos de esa cuenta de Windows.
+- **Al recibir a un grupo** pulsa la estrella junto a **Nuevo programa**. Para continuar una sesión, elige **Cambiar**. Para recibir al siguiente grupo con 0 XP y el tablero vacío, elige **Nuevo equipo**. Pide dos apodos de fantasía. Cualquier persona que use esa sesión de Windows puede cambiar de equipo.
+- **Al terminar** guarda los programas con el disquete. Los archivos **.robotec** sirven para llevar los bloques y el laberinto a otra laptop. Las insignias y las fichas de motores se guardan por separado en la computadora.
+- **Para limpiar la laptop** abre la estrella y elige **Preparar otra sesión**. Puedes reiniciar el equipo activo o borrar todos los equipos y sus avances. Para restablecer también los ajustes físicos, marca la casilla de motores y selección del Nano. Revisa el alcance antes de confirmar. Los archivos que guardaste con el disquete se conservan.
+
 ## Taller exprés · 75 minutos
 
 Prepara por equipo una laptop con [RoboTec Makers](https://github.com/GerardoDC14/RoboTec-Makers/releases/latest), una Tortuga armada con batería cargada, un cable USB de datos y una cinta métrica. Arma un laberinto corto con cajas, una entrada y una meta visibles. Antes de recibir al grupo, comprueba la conexión USB y el sentido de las ruedas como se indica en la siguiente actividad.
@@ -23,7 +30,11 @@ Si quedan 15 minutos, prueben **Contrarreloj → Mi laberinto**. Guarden una mar
 
 Pide al equipo que programe **Girar a la izquierda al 60 % → Esperar → Detener**. Una rueda avanza y la otra retrocede. Pregunta qué cambiaría al esperar más tiempo. Para ver las dos ruedas en acción, usen primero la cámara lenta.
 
-En **Más bloques**, el símbolo **≈** significa «aproximadamente». El giro de 90° usa una espera de 0.642 s al 60 % nominal, calculada con las medidas y la velocidad de referencia del simulador. El Nano controla la duración. La Tortuga carece de una medición del ángulo final en este programa. Las diferencias entre motores y el agarre de las ruedas cambian el resultado. Los ajustes porcentuales de **Motores** siguen activos.
+En **Más bloques**, el símbolo **≈** significa «aproximadamente». **Girar ≈** empieza con 0.642 s por cada 90° al 60 % de potencia nominal. El Nano controla el tiempo y desconoce el ángulo final. Los porcentajes por rueda de **Motores** siguen activos.
+
+1. Marca una esquina de 90° en el piso. Alinea el frente de la Tortuga con el primer lado y programa un solo giro de 90° a la izquierda. Carga los bloques con las ruedas levantadas y los motores apagados. Prueba el recorrido en el piso despejado.
+2. En **Motores**, ajusta el tiempo del lado izquierdo. Si se pasa de la marca, acórtalo. Si le falta giro, alárgalo. Guarda y vuelve a cargar el programa en cada prueba. Repite hacia la derecha.
+3. Elige 45° y 180° en la vista previa. Para un tiempo de 0.8 s a 90°, el programa calcula 0.4 s y 1.6 s, respectivamente. Revisa los tiempos al cambiar la batería, la potencia o el piso. Una copia editada en modo avanzado necesita sus propios ajustes.
 
 ### Práctica opcional de estacionamiento
 
@@ -62,7 +73,7 @@ Para probar su propio programa, elijan **Retos → Frena a 10 cm**. Activen **C�
 
 Si queda tiempo, propón **Estaciona**. Pide que ajusten la espera en centésimas de segundo y comparen dos intentos. En **Mi laberinto**, abre **Piso** para indicar el lado de una baldosa. Con **Caja**, pide al grupo que reproduzca dos cajas distintas y que las una al ver **Bordes unidos**. Propón que construyan un pasillo con **Ctrl + arrastrar**. Pueden girar la copia con **Espacio** y apagar o activar el imán con **M**. Pidan a otra persona de la mesa que elija el rumbo de salida usando el dibujo de la Tortuga. El sensor azul señala el frente.
 
-**Insignias** muestra ocho metas y conserva los logros de esa cuenta de Windows en la laptop. Úsalas para conversar sobre lo que hizo el grupo. Para calificar una prueba física, toma las medidas con la regla y usa la tabla siguiente.
+**Insignias** reúne 18 metas de cada equipo. Las pendientes aparecen primero. Al pulsar una tarjeta se abre su actividad. Cada meta vale 10 XP y otra solución en una pista superada vale 5 XP. Para continuar desde 80 XP, pide al equipo que consiga **Primera medida** marcando dos puntos del piso con **Medir**. En el editor, **Pregúntame → Última prueba** permite explicar el resultado del simulador. Para calificar el intento físico, usa la regla y la tabla siguiente.
 
 ### Cómo arbitrar
 
