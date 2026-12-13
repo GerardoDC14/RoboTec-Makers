@@ -21,6 +21,14 @@ Instala y prueba el USB antes de la sesión. Pulsa el número de versión de Rob
 
 Si el tiempo se reduce, conserva una prueba en pantalla y dos distancias físicas distintas. Reserva cinco minutos para explicar el resultado.
 
+## Cómo aprovechar el simulador
+
+Antes de probar, pide al equipo que abra **Retos** y elija una predicción. Activa **Cámara lenta** y usa **Pausar** cuando se ilumine una decisión. Pide que lean la distancia en centímetros y señalen qué bloque se ejecutará después. Con **Continuar** pueden verificarlo. Para probar otra distancia, elige **Retos → Caja sorpresa → Mover la caja**.
+
+Para una competencia breve, usen **Equipos** por turnos en la misma computadora. Cada equipo guarda su programa, elige un color y prueba con la caja a 45 cm. El marcador compara la mejor frenada de cada color con la meta de 10 cm. Dos marcas a la misma distancia de la meta empatan. Al abrir otro archivo, vuelvan a seleccionar el color antes de probar. Al cerrar la aplicación se borra el marcador.
+
+**Insignias** muestra siete metas y conserva los logros de esa cuenta de Windows en la laptop. Úsalas para conversar sobre lo que hizo el grupo. Para calificar una prueba física, toma las medidas con la regla y usa la tabla siguiente.
+
 ## Cómo arbitrar
 
 Marca la posición inicial desde la cara frontal del sensor hasta la cara de la caja. Antes de cada carga, apaga la alimentación de los motores y levanta las ruedas. Espera el aviso verde de carga terminada. Haz las pruebas en el piso, con un asesor a cargo del interruptor y sin manos ni pies delante del robot. Si el robot pierde la caja, corta la alimentación. Un sensor sin eco puede interpretarse como camino libre.
