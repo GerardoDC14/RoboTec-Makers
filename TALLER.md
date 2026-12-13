@@ -12,9 +12,9 @@ Instala y prueba el USB antes de la sesión. Pulsa el número de versión de Rob
 
 | Minutos | Actividad | Pregunta para el equipo |
 | --- | --- | --- |
-| 0–10 | Demuestra el sensor con la caja. Reparte los roles de programación, medición y prueba. | ¿Desde dónde medirías los 10 cm? |
+| 0–10 | Demuestra el sensor con la caja. Asigna cuatro roles por laptop. Una persona programa, otra mide, otra prueba y otra registra el resultado. | ¿Desde dónde medirías los 10 cm? |
 | 10–25 | Prueben un avance corto y una parada. Cambien una sola cantidad y observen qué pasa. | ¿Qué cambia si duplicas el tiempo? |
-| 25–45 | Abran **Probar el reto**. Prueben la misma idea con la caja a 45, 80 y 60 cm. | ¿Por qué un tiempo fijo puede funcionar una sola vez? |
+| 25–45 | Abran **Simulador → Retos → Frena a 10 cm**. Prueben la misma idea con la caja a 45, 80 y 60 cm. | ¿Por qué un tiempo fijo puede funcionar una sola vez? |
 | 45–65 | Carguen el programa y repitan las tres distancias en el piso. Cambien de rol en cada intento. | ¿La lectura del sensor coincide con la regla? |
 | 65–80 | Dejen que otro equipo elija dónde colocar la caja. Usen el mismo programa durante la serie. | ¿Qué tan cerca de 10 cm pueden quedarse? |
 | 80–90 | Guarden el archivo y compartan el cambio que más ayudó. | ¿Qué harían distinto con otra batería o en otro piso? |
@@ -23,11 +23,15 @@ Si el tiempo se reduce, conserva una prueba en pantalla y dos distancias física
 
 ## Cómo aprovechar el simulador
 
-Antes de probar, pide al equipo que abra **Retos** y elija una predicción. Activa **Cámara lenta** y usa **Pausar** cuando se ilumine una decisión. Pide que lean la distancia en centímetros y señalen qué bloque se ejecutará después. Con **Continuar** pueden verificarlo. Para probar otra distancia, elige **Retos → Caja sorpresa → Mover la caja**.
+![El sensor indica 9.77 cm dentro de la franja verde tras ajustar el programa](imagenes/reto.png)
 
-Para una competencia breve, usen **Equipos** por turnos en la misma computadora. Cada equipo guarda su programa, elige un color y prueba con la caja a 45 cm. El marcador compara la mejor frenada de cada color con la meta de 10 cm. Dos marcas a la misma distancia de la meta empatan. Al abrir otro archivo, vuelvan a seleccionar el color antes de probar. Al cerrar la aplicación se borra el marcador.
+Para presentar los bloques, abre **Simulador → Retos → ¿Qué pasará?**. Cada ejemplo tiene su propio programa y su pista. Pide al grupo que lea los bloques y elija un resultado antes de pulsar **Comprobar predicción**. Revisen la explicación de Roboteus y comenten qué cambiarían. Al acertar una vez reciben **Buen ojo**.
 
-**Insignias** muestra siete metas y conserva los logros de esa cuenta de Windows en la laptop. Úsalas para conversar sobre lo que hizo el grupo. Para calificar una prueba física, toma las medidas con la regla y usa la tabla siguiente.
+Para probar su propio programa, elijan **Retos → Frena a 10 cm**. Activen **Cámara lenta** y pulsen **Pausar** cuando se ilumine una decisión. Pide que lean la distancia en centímetros y señalen qué bloque se ejecutará después. Para probar otra distancia, elijan **Retos → Caja sorpresa → Mover la caja**. Si los sonidos distraen, pueden silenciarlos con el altavoz de la barra superior.
+
+Si queda tiempo, propón **Estaciona**. Pide que ajusten la espera en centésimas de segundo y comparen dos intentos. En **Mi laberinto**, midan dos cajas diferentes y únanlas con el **Imán** de **Caja a medida**. Pidan a otra persona de la mesa que elija el rumbo de salida usando el dibujo de la Tortuga. El sensor azul señala el frente.
+
+**Insignias** muestra ocho metas y conserva los logros de esa cuenta de Windows en la laptop. Úsalas para conversar sobre lo que hizo el grupo. Para calificar una prueba física, toma las medidas con la regla y usa la tabla siguiente.
 
 ## Cómo arbitrar
 
