@@ -114,6 +114,21 @@ Tras la parada, apaga los motores y mide la separación desde el sensor. En el s
 
 Otorga un punto por cada intento sin contacto que termine entre 8 y 12 cm. En caso de empate, gana la menor diferencia con 10 cm en la ronda sorpresa. Pide a todos los equipos que expliquen una predicción y lo que midieron.
 
+### Guíen al equipo con RoboTeus
+
+Después de la primera simulación, inviten al equipo a pulsar **Pista**. Den unos segundos para discutir la pregunta antes de avanzar. Si varias pruebas terminan con el mismo problema, RoboTeus empieza en un paso más avanzado. Pueden volver a **Qué pasó** para recuperar la pregunta inicial.
+
+| Paso | Actividad para el equipo |
+|---|---|
+| Qué pasó | Describan el resultado en una frase, sin cambiar el programa. |
+| Dónde | Señalen en la vista superior el último movimiento de la Tortuga. |
+| Bloque | Usen **Ver bloque**. Si aparece **Sin consultas al sensor**, expliquen la diferencia entre ver la distancia en pantalla y usarla en una decisión. |
+| Prueba | En **Mi laberinto**, elijan **Ensayar en copia**. Cada integrante hace su predicción antes de comparar los recorridos. |
+
+Al superar el reto, abran **¿Qué funcionó?** y pidan a un integrante que explique la estrategia. En el editor, **Pregúntame → Última prueba** muestra los avances del equipo. Las pistas funcionan sin internet. Para el siguiente grupo usen **Nuevo equipo**.
+
+![Última simulación de un equipo en el editor de bloques](imagenes/memoria.png)
+
 ### Pistas para desbloquear al grupo
 
 - **Siempre se detiene en el mismo lugar.** Pregunta qué dato cambia cuando se mueve la caja. Invita al equipo a explorar los bloques azules y el alcance del ultrasónico.

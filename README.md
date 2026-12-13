@@ -2,14 +2,14 @@
 
 Programa el robot Tortuga con bloques, prueba tus ideas en un simulador 3D y llévalas al Arduino Nano por USB. La aplicación y las actividades están en español.
 
-**[Descargar RoboTec Makers 1.8.1 para Windows x64](https://github.com/GerardoDC14/RoboTec-Makers/releases/download/v1.8.1/RoboTec-Makers-1.8.1-Setup.exe)** · [Última versión disponible](https://github.com/GerardoDC14/RoboTec-Makers/releases/latest) · [Guía para asesores](TALLER.md)
+**[Descargar RoboTec Makers 1.9.0 para Windows x64](https://github.com/GerardoDC14/RoboTec-Makers/releases/download/v1.9.0/RoboTec-Makers-1.9.0-Setup.exe)** · [Última versión disponible](https://github.com/GerardoDC14/RoboTec-Makers/releases/latest) · [Guía para asesores](TALLER.md)
 
 ![El editor de RoboTec Makers con RoboTeus, el laberinto y la conexión al Nano](imagenes/editor.png)
 
 ## Instala en tu laptop
 
 1. Usa Windows 10 u 11 de 64 bits. Si ya usas RoboTec Makers, guarda tu programa en un archivo `.robotec` y cierra la aplicación.
-2. Descarga y ejecuta **RoboTec-Makers-1.8.1-Setup.exe**. En la página de descargas elige el archivo `.exe` en **Assets**. Los archivos `latest.yml` y `.blockmap` son para la aplicación. El ZIP y el TAR contienen la documentación.
+2. Descarga y ejecuta **RoboTec-Makers-1.9.0-Setup.exe**. En la página de descargas elige el archivo `.exe` en **Assets**. Los archivos `latest.yml` y `.blockmap` son para la aplicación. El ZIP y el TAR contienen la documentación.
 3. Si ves «¿Preparar esta computadora para conectar el Arduino Nano?», elige **Sí** con ayuda de tu asesor. Windows puede pedir permisos de administrador para preparar la conexión USB. El instalador de la aplicación carece de firma de editor. Comprueba el origen y el SHA-256 que aparece en la publicación.
 4. Busca la cara de RoboTeus sobre fondo azul en el menú Inicio y abre **RoboTec Makers**. Puedes programar, simular y comprobar tus bloques sin conectar el robot. Una vez descargado el instalador, puedes trabajar sin internet.
 
@@ -17,7 +17,7 @@ El instalador incluye las herramientas de Arduino para el Nano clásico ATmega32
 
 ## Actualiza la aplicación
 
-Si usas una versión anterior a la 1.5.2, instala la 1.8.1 una vez sobre tu versión actual. Guarda tu programa y cierra la aplicación antes de ejecutar el instalador.
+Si usas una versión anterior a la 1.5.2, instala la 1.9.0 una vez sobre tu versión actual. Guarda tu programa y cierra la aplicación antes de ejecutar el instalador.
 
 Desde la 1.5.2, RoboTec Makers busca versiones nuevas en GitHub al abrirse y cada seis horas mientras la aplicación sigue abierta. Con internet, descarga las actualizaciones en segundo plano y verifica su firma. Pulsa el número de versión junto a **RoboTec Makers** para buscar actualizaciones o ver el progreso. Cuando esté lista, guarda tu trabajo y pulsa **Actualizar y reiniciar**. Puedes dejarlo para después de clase.
 
@@ -59,13 +59,26 @@ Pulsa **Pregúntame** junto a RoboTeus. En **¿Qué hará?** puedes leer tu prog
 
 ![RoboTeus interpreta un giro a la izquierda y otro a la derecha](imagenes/coach.png)
 
+### Sigan una pista de RoboTeus
+
+Cuando termine el recorrido en el simulador, pulsen **Pista** junto a RoboTeus. Si se repite la dificultad en la misma pista, la ayuda avanza un paso. Pueden regresar con **Atrás** o elegir cualquiera de los cuatro pasos.
+
+1. **Qué pasó**. Lean el resultado en equipo. ¿Coincide con lo que esperaban?
+2. **Dónde**. Ubiquen en el mapa el tramo final. La flecha muestra hacia dónde miraba la Tortuga.
+3. **Bloque**. Lean qué instrucción conviene revisar. El indicador muestra la distancia de la pista, incluso si sus bloques nunca consultaron el sensor. Pulsen **Ver bloque** para encontrar la pieza en el editor.
+4. **Prueba**. Cambien una sola cosa. En **Mi laberinto** pueden elegir **Ensayar en copia** antes de modificar el programa.
+
+![RoboTeus explica por qué la Tortuga se movió durante la espera](imagenes/pista-teus.png)
+
+Si superan el reto, pulsen **¿Qué funcionó?**. Expliquen a otro equipo cómo lo hicieron. En el editor, **Pregúntame → Última prueba** conserva el resultado, los intentos y las habilidades del equipo en esta computadora. Si editaron los bloques, vuelvan a simular para que la pista corresponda al programa actual.
+
 ### ¿Qué cambia si esperamos menos?
 
-En **Pregúntame → Ensaya conmigo**, RoboTeus recorre **Mi laberinto** con los bloques de su equipo durante un máximo de 20 segundos simulados. La línea azul muestra el recorrido, el círculo rojo marca un choque y la estrella indica la meta.
+En **Pregúntame → Ensaya conmigo**, RoboTeus recorre **Mi laberinto** con los bloques de su equipo durante un máximo de 20 segundos simulados. RoboTeus puede probar hasta cinco cambios por separado y elegir uno para comparar. La línea azul muestra el recorrido, el círculo rojo marca un choque y la estrella indica la meta.
 
 ![RoboTeus detecta que la Tortuga sigue avanzando mientras espera](imagenes/ensayo.png)
 
-Cuando RoboTeus proponga cambiar un valor, voten entre **Menos**, **Igual** y **Más**. La pregunta se refiere a los centímetros que recorrerá la Tortuga. Comparen la línea azul con la ruta de la copia en rosa. Fíjense en el tiempo, el punto final y la dirección. En el ejemplo, esperar 1.5 s en vez de 3 s deja espacio para girar.
+Cuando RoboTeus proponga cambiar un valor, voten entre **Menos**, **Igual** y **Más**. La pregunta se refiere a los centímetros que recorrerá la Tortuga. Si las dos Tortugas chocan o ambas llegan a la meta, una diferencia menor de medio centímetro cuenta como **Igual**. Comparen la línea azul con la ruta de la copia en rosa. Fíjense en el tiempo, el punto final y la dirección. En el ejemplo, esperar 1.5 s en vez de 3 s deja espacio para girar.
 
 ![El equipo compara el resultado original con una copia que espera la mitad](imagenes/comparar.png)
 
