@@ -2,14 +2,14 @@
 
 Programa el robot Tortuga con bloques, prueba tus ideas en un simulador 3D y llévalas al Arduino Nano por USB. La aplicación y las actividades están en español.
 
-**[Descargar RoboTec Makers 1.5.0 para Windows x64](https://github.com/GerardoDC14/RoboTec-Makers/releases/download/v1.5.0/RoboTec-Makers-1.5.0-Setup.exe)** · [Última versión disponible](https://github.com/GerardoDC14/RoboTec-Makers/releases/latest) · [Guía para asesores](TALLER.md)
+**[Descargar RoboTec Makers 1.5.1 para Windows x64](https://github.com/GerardoDC14/RoboTec-Makers/releases/download/v1.5.1/RoboTec-Makers-1.5.1-Setup.exe)** · [Última versión disponible](https://github.com/GerardoDC14/RoboTec-Makers/releases/latest) · [Guía para asesores](TALLER.md)
 
 ![Editor de bloques de RoboTec Makers con el reto de precisión y el laberinto](imagenes/editor.png)
 
 ## Instala en tu laptop
 
 1. Usa Windows 10 u 11 de 64 bits. Si ya usas RoboTec Makers, guarda tu programa en un archivo `.robotec` y cierra la aplicación.
-2. Descarga y ejecuta **RoboTec-Makers-1.5.0-Setup.exe**. En la página de descargas elige el archivo `.exe` en **Assets**. Los archivos ZIP y TAR que ofrece GitHub contienen la documentación de este repositorio.
+2. Descarga y ejecuta **RoboTec-Makers-1.5.1-Setup.exe**. En la página de descargas elige el archivo `.exe` en **Assets**. Los archivos ZIP y TAR que ofrece GitHub contienen la documentación de este repositorio.
 3. Si ves «¿Preparar esta computadora para conectar el Arduino Nano?», elige **Sí** con ayuda de tu asesor. Windows puede pedir permisos de administrador para preparar la conexión USB. El instalador de la aplicación carece de firma de editor. Comprueba el origen y el SHA-256 que aparece en la publicación.
 4. Abre **RoboTec Makers**. Puedes programar, simular y comprobar tus bloques sin conectar el robot. Una vez descargado el instalador, puedes trabajar sin internet.
 
@@ -30,6 +30,10 @@ En **Simulador**, elige **Desde arriba**. Escribe cuánto mide un lado de la bal
 - **Probar programa** ejecuta los bloques. Guarda tu archivo `.robotec` con el disquete para conservar la pista y el programa.
 
 ![Pista de baldosas de 10 cm y dos cajas con dimensiones propias](imagenes/pista.png)
+
+En **Ver robot**, arrastra con el botón izquierdo para girar la vista y usa la rueda para acercarte. Activa **Ver alcance del ultrasónico** para ver el abanico que sale del sensor frontal. Cuando el sensor detecta una caja, el indicador **Ultrasónico** muestra la distancia en centímetros.
+
+![Vista de la Tortuga con el sensor frontal orientado hacia una caja](imagenes/tortuga.png)
 
 ## Prueba en el robot
 
