@@ -6,7 +6,7 @@
 
 Prepara por equipo una laptop con [RoboTec Makers](https://github.com/GerardoDC14/RoboTec-Makers/releases/latest), un robot Tortuga armado y cargado, un cable USB de datos, una caja de cartón de cara plana, una regla o cinta métrica y cinta para marcar el piso. Reserva un carril despejado de al menos 1.5 m de largo. La caja debe cubrir el frente del sensor y quedar perpendicular al recorrido.
 
-Instala y prueba el USB antes de la sesión. Con las ruedas levantadas, revisa un avance corto, la parada y el sentido de las dos ruedas. En **Motores**, invierte solo el lado que gire al revés y vuelve a cargar el programa con la alimentación de los motores apagada. Usa la misma laptop con el mismo robot durante el taller. Comprueba en el monitor serial a 115200 baudios que el sensor responde al mover la caja.
+Instala y prueba el USB antes de la sesión. Pulsa el número de versión de RoboTec Makers para revisar las actualizaciones. En cada mesa, abre **Diagrama** y confirma que la rueda conectada a OUT1 y OUT2 coincida con la selección de **Motores**. Con las ruedas levantadas, revisa un avance corto, la parada y el sentido de las dos ruedas. En **Motores**, invierte solo el lado que gire al revés y vuelve a cargar el programa con la alimentación de los motores apagada. Usa la misma laptop con el mismo robot durante el taller. Comprueba en el monitor serial a 115200 baudios que el sensor responde al mover la caja.
 
 ## Secuencia de la sesión
 
