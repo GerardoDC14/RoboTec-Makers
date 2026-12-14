@@ -2,6 +2,8 @@
 
 ## Prepara las laptops
 
+- **Para configurar el taller** abre el engrane de la esquina superior derecha. Activa **Mostrar Logo** si quieres que el logo aparezca en la barra y en la portada del instructivo. La opción empieza desactivada y se conserva al cambiar de equipo en la misma cuenta de Windows. Ajusta el sonido y la voz de RoboTeus por separado para cada equipo.
+
 - **Antes de la clase** identifica las Tortugas con una etiqueta y comprueba en **Motores** que esté seleccionada la ficha del robot de cada mesa. Los ajustes del robot físico se comparten entre los equipos de esa cuenta de Windows.
 - **Al recibir a un grupo** pulsa la estrella junto a **Nuevo programa**. Para continuar una sesión, elige **Cambiar**. Para recibir al siguiente grupo con 0 XP y el tablero vacío, elige **Nuevo equipo**. En la bienvenida, pidan un nombre inventado para el equipo y otro para la Tortuga. Pueden omitir ambos con **Ahora no**. Cualquier persona que use esa sesión de Windows puede cambiar de equipo.
 - **Al terminar** guarda los programas con el disquete. Los archivos **.robotec** sirven para llevar los bloques y el laberinto a otra laptop. Las insignias y las fichas de motores se guardan por separado en la computadora.
